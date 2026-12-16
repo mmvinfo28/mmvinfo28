@@ -6,7 +6,7 @@
 ## Live
 
 - <img src="assets/live.svg" width="14" align="absmiddle" alt=""> **[Semestr](https://semestr.app)** — University planner: schedule, assignments, and study time in one place. Next.js + Supabase.
-- <img src="assets/live.svg" width="14" align="absmiddle" alt=""> **[Nation Clash](https://www.nationclash.gg)** — World competition of short skill games. Every player represents a nation and climbs the national leaderboard.
+- <img src="assets/live.svg" width="14" align="absmiddle" alt=""> **[neetbridge](https://chromewebstore.google.com/detail/neetbridge/jpmpjekmagppmlfpmdegehoaelhhdomh)** — Chrome extension that syncs LeetCode and NeetCode: solve on one, it is submitted and ticked on the other. Manifest V3 + Python.
 
 ## Repos
 
